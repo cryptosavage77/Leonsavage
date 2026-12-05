@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @cryptosavage77
 - 👀 I’m interested in AI innovation, Building AI Agents to improve tasks handling and efficiency.
-- 🌱 I’m currently learning, I'm an evryday learner of life, I have no coding background what so ever,
+- 🌱 I’m currently learning, I'm an everyday learner of life, I have no coding background what so ever,
 - but I want to keep learing, I just don't have money to pay for courses so I have to take the long way
 - and just jump right in and trying to make sense of the tools and the language to speak to be able to
 - connect these things so they can function and create a symphony of harmony. Well we will see what happens.
